@@ -89,8 +89,6 @@
        // 今回選んだ名前をスマホのブラウザに保存（紐付け）
        localStorage.setItem('myTeacherName', name);
        savedMsg.style.display = 'block';
-       localstorage.setItem('otameshi','odng');
-       savedMsg.style.display = 'block';
        alert(`${name} の所在情報を送信しました！`);
      } catch (err) {
        alert('送信エラー: ' + err.message);
