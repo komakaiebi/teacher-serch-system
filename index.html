@@ -78,6 +78,7 @@
    document.getElementById('location-form').onsubmit = async (e) => {
      e.preventDefault();
      const name = select.value;
+     const 
      const location = document.getElementById('location-name').value.trim();
      if (!name || !location) return;
      try {
@@ -88,7 +89,8 @@
        });
        // 今回選んだ名前をスマホのブラウザに保存（紐付け）
        localStorage.setItem('myTeacherName', name);
-       localstorage.setItem("otameshi",'odng');
+       savedMsg.style.display = 'block';
+       localstorage.setItem('otameshi','odng');
        savedMsg.style.display = 'block';
        alert(`${name} の所在情報を送信しました！`);
      } catch (err) {
